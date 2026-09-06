@@ -14,6 +14,7 @@ Pages get added as decisions settle, not in a batch at the end. If something her
 - [[Tool identity comes from the kernel]]. Asking the file what it is gets you an answer about a file. Ask the kernel what is running.
 - [[Tamper evident is not rollback proof]]. A hash chain proves its own consistency and nothing else. Where the missing value has to come from.
 - [[Why a release build refuses to link]]. The certificate extensions use an OID arc totem does not own yet, and the compiler enforces that.
+- [[The branch that could never run]]. Grants did not survive a restart, because the code that restored them could never execute. What an accurate comment next to dead code does to a reviewer.
 
 ## Status
 
